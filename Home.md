@@ -3,7 +3,7 @@
 - [Models](Models)
 - [Services](Services)
 
-### Javascript 참고하면 좋은 자료
+### Javascript 참고자료
 
 - [Clean Code Javascript](https://github.com/qkraudghgh/clean-code-javascript-ko)
 - [성능 덕후를 위한 자바스크립트 코딩 패턴 (중급 이상)](https://joshuajangblog.wordpress.com/2016/11/21/javascript-coding-pattern-for-junior-web-developer)
