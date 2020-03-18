@@ -1,4 +1,4 @@
-## User Model
+## User
 
 - kakaoName: 카카오 톡방 닉네임 (닉네임 외 정보는 개인정보로 속할 수도 있어서 수집X)
 - kakaoThumb: 카카오 톡방 프로필 사진 Hashcode (닉네임 변경 시 본인 추적 보조용)
@@ -8,7 +8,7 @@
   - ~~가장 많이 플레이하는 포지션을 1로 두고 나머지 포지션은 플레이 빈도 비율로 환산~~
   - ~~EX) [1, 0.6, 0.8, 0, 0]~~
 
-## Summoner Model
+## Summoner
 
 롤 계정정보 (본캐, 부캐1, 부캐2 ... )
 
@@ -18,8 +18,7 @@
 - tier: 솔랭티어
 - ...
 
-## Party Model
-
+## Party
 - startsAt: 예약 시간 (Range 설정 가능해야 할까?)
 - maxUser: 인원 수: 5 or 10
 
@@ -28,13 +27,13 @@
 - userID: 참여한 유저(User Model ID)
 - partyID: 참여된 파티(Party Model ID)
 
-## ClanBattleLog Table
+## ClanBattleLog
 
 - redUserID1~5: 참여한 유저(User Model ID)
 - blueUserID1~5: 참여한 유저(User Model ID)
 - winner: (0: red, 1: blue)
 
-## Learned Model
+## Learned
 
 기존 가르치기 학습 데이터
 
