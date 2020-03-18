@@ -1,6 +1,3 @@
-- [Model](Model)
-# Services
-
 ## User Service
 
 커뮤니티 멤버들의 관리를 위한 서비스
